@@ -737,3 +737,23 @@
 	path = cluster-logging/loki-server
 	url = https://github.com/openshift/loki.git
 	branch = upstream-v3.7.9
+[submodule "multicluster-engine/assisted-image-service"]
+	path = multicluster-engine/assisted-image-service
+	url = https://github.com/openshift/assisted-image-service.git
+	branch = release-ocm-2.15
+[submodule "multicluster-engine/assisted-installer"]
+	path = multicluster-engine/assisted-installer
+	url = https://github.com/openshift/assisted-installer
+	branch = release-ocm-2.15
+[submodule "multicluster-engine/assisted-installer-agent"]
+	path = multicluster-engine/assisted-installer-agent
+	url = https://github.com/openshift/assisted-installer-agent
+	branch = release-ocm-2.15
+[submodule "multicluster-engine/assisted-service"]
+	path = multicluster-engine/assisted-service
+	url = https://github.com/openshift/assisted-service.git
+	branch = release-ocm-2.15
+[submodule "multicluster-engine/hypershift"]
+	path = multicluster-engine/hypershift
+	url = https://github.com/openshift/hypershift.git
+	branch = release-4.21
