@@ -30,6 +30,8 @@ The pipeline supports building the following operators:
 - **web-terminal**: Web Terminal Operator
 - **secondary-scheduler**: Secondary Scheduler Operator
 
+Which versions each okderators catalog ships, and whether they work on its OKD release: [COMPATIBILITY.md](COMPATIBILITY.md).
+
 ## Building Operators
 Check out [BUILDING.md](BUILDING.md) for detailed instructions on how to build an operator.
 
