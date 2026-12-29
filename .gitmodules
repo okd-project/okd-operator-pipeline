@@ -757,3 +757,7 @@
 	path = multicluster-engine/hypershift
 	url = https://github.com/openshift/hypershift.git
 	branch = release-4.21
+[submodule "nvidia-gpu-operator"]
+	path = nvidia-gpu-operator
+	url = https://github.com/NVIDIA/gpu-operator
+	branch = release-26.7
